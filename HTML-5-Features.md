@@ -1,3 +1,5 @@
+http://www.codeproject.com/Articles/702051/important-HTML-Interview-questions-with-answe#Introduction
+
 ### If I do not put <! DOCTYPE html> will HTML 5 work?
 No, browser will not be able to identify that it’s a HTML document and HTML 5 tags will not function properly.
 
