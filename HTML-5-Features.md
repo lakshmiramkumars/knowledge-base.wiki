@@ -25,6 +25,7 @@ What is datalist in HTML 5?
 Datalist element in HTML 5 helps to provide autocomplete feature in a textbox as shown below.
 
 
+![css box](/Users/ramkumarseshadri/Downloads/cssbox.jpg)
 
 Below is the HTML code for DataList feature:-
 
